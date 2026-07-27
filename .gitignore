@@ -1,0 +1,47 @@
+# secrets — never commit
+.env
+*.key
+openai-api.txt
+secrets/
+
+# local project files (kept on the server, not part of the public release)
+jupyter_notebook/
+writing/
+data/
+result/
+save/
+plm_models/
+
+# model weights / checkpoints
+*.safetensors
+*.pt
+*.pth
+*.bin
+*.ckpt
+*.model
+**/checkpoint-*/
+
+# data / result CSVs (the released suffixes.csv is the one exception)
+*.csv
+*.tsv
+!suffixes.csv
+
+# manuscript PDFs (journal copyright)
+*.pdf
+
+# logs
+*.log
+nohup.out
+
+# python / jupyter caches
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+**/.ipynb_checkpoints/
+
+# git pack / OS
+*.pack
+*.idx
+.DS_Store
+Thumbs.db
+*.swp

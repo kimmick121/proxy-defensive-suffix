@@ -1,0 +1,9 @@
+cff-version: 1.2.0
+message: "If you use this code or the released defensive suffixes, please cite the paper."
+title: "Practical Adversarial Defense for LLMs via Lightweight Suffix Optimization in Resource-Constrained Environments"
+authors:
+  - family-names: "Kim"
+    given-names: "Minkyoung"
+year: 2026
+# doi: 10.5281/zenodo.XXXXXXX  # fill in after archiving a GitHub release on Zenodo
+license: MIT

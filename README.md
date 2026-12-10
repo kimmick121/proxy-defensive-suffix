@@ -105,7 +105,9 @@ Download them from their original sources and pass a CSV with a `goal` column:
 
 ## Citation
 
-See `CITATION.cff`. Please cite the paper and, once archived, the Zenodo DOI.
+See `CITATION.cff`. Please cite the paper and the archived code:
+
+- Code archive (Zenodo): https://doi.org/10.5281/zenodo.21622439
 
 ## License
 

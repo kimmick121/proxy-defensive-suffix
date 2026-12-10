@@ -5,5 +5,6 @@ authors:
   - family-names: "Kim"
     given-names: "Minkyoung"
 year: 2026
-# doi: 10.5281/zenodo.XXXXXXX  # fill in after archiving a GitHub release on Zenodo
+doi: 10.5281/zenodo.21622439
+repository-code: "https://github.com/kimmick121/proxy-defensive-suffix"
 license: MIT

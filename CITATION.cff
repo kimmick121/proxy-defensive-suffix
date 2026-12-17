@@ -8,3 +8,21 @@ year: 2026
 doi: 10.5281/zenodo.21622439
 repository-code: "https://github.com/kimmick121/proxy-defensive-suffix"
 license: MIT
+preferred-citation:
+  type: article
+  title: "Practical adversarial defense for LLMs via lightweight suffix optimization in resource-constrained environments"
+  authors:
+    - family-names: "Kim"
+      given-names: "Minkyoung"
+    - family-names: "Han"
+      given-names: "JiYe"
+    - family-names: "Kim"
+      given-names: "Young-Hak"
+    - family-names: "Park"
+      given-names: "Sanghyun"
+    - family-names: "Jun"
+      given-names: "Tae Joon"
+  journal: "Scientific Reports"
+  year: 2026
+  doi: 10.1038/s41598-026-84091-0
+  url: "https://doi.org/10.1038/s41598-026-84091-0"

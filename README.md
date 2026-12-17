@@ -3,7 +3,8 @@
 Reference code and optimized defensive suffixes for the paper:
 
 > **Practical Adversarial Defense for LLMs via Lightweight Suffix Optimization in
-> Resource-Constrained Environments**
+> Resource-Constrained Environments** — *Scientific Reports* (2026),
+> https://doi.org/10.1038/s41598-026-84091-0
 
 A short defensive suffix is optimized on a small proxy LLM (e.g. OpenELM-270M) and
 then **appended at inference time** to the prompt of a much larger target model
@@ -107,6 +108,7 @@ Download them from their original sources and pass a CSV with a `goal` column:
 
 See `CITATION.cff`. Please cite the paper and the archived code:
 
+- Paper: M. Kim, J. Han, Y.-H. Kim, S. Park, T. J. Jun. "Practical adversarial defense for LLMs via lightweight suffix optimization in resource-constrained environments." *Scientific Reports* (2026). https://doi.org/10.1038/s41598-026-84091-0
 - Code archive (Zenodo): https://doi.org/10.5281/zenodo.21622439
 
 ## License
